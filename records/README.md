@@ -12,3 +12,5 @@
 新增结果的约定（`AGENTS.md`）：文件名带日期；内容里写设备、版本、条件；文档里引用时注明这是实机、仿真还是离线。
 
 `offline/`：2026-11-30 起的收敛任务离线核算、既有日志分析和仿真计时证据。[首批说明](../docs/current/2026-11-30-收敛任务首批离线验证.md)；其中 GR1 是对已有实机局部记录的分析，SP1/ST2 是本次仿真/模型结果，不能混作新的实机试验。
+
+2026-12-12 起，各实验的 `runs/` 原始数据移到本机 `data/records-offline/<实验名>/runs/`（`data/` 不入库），库内只留 manifest、验收审计和日志；文档直接引用的三处原始片段（precision-routing 的 gr6-five-stacks、known-level 的 known-level-camera-v2、plan-stack 的 stack-order-probe）仍保留在库内，链接不断。
